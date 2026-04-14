@@ -1,0 +1,5 @@
+com/ragops/service/DocumentLoaderServiceTest.class
+com/ragops/service/EmbeddingIngestionServiceTest.class
+com/ragops/service/ChunkingServiceTest.class
+com/ragops/contoller/IngestionControllerTest.class
+com/ragops/HealthControllerTest.class

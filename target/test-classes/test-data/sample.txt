@@ -1,0 +1,4 @@
+This is a sample text document.
+It has multiple lines of content.
+We use it to verify that the text reader loads correctly.
+The DocumentLoaderService should return this as a single document.
