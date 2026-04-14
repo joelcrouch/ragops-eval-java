@@ -1,6 +1,7 @@
 # RAG Optimization Engine
 
 An automated evaluation pipeline for optimizing Retrieval-Augmented Generation (RAG) systems. This tool moves beyond "vibes-based" development by running systematic grid searches across chunking strategies and retrieval depths to find the mathematical "sweet spot" for your specific documentation.
+You can see a 'walk-through' example and explanation here: https://coderuncookies.vercel.app/blog/rag_optimization.  
 
 ## 🚀 Overview
 
